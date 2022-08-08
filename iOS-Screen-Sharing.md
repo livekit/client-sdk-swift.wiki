@@ -24,6 +24,6 @@ Add your extension to an app group by going to your extension's target in the pr
 * Clear out any existing overrides, as the `LKSampleHandler` class takes care of handling the broadcast. 
 * Override `appGroupIdentifier()` to return the app group identifier for your extension.
 
-The result should look similar to the one in our [example](https://github.com/livekit/client-example-swift/blob/main/iOS/BroadcastExt/SampleHandler.swift)
+The result should look similar to the one in our [example](https://github.com/livekit/client-example-swift/blob/main/iOS/BroadcastExt/SampleHandler.swift).
 
 Your broadcast extension is now ready for broadcast.
