@@ -6,7 +6,6 @@ Screen Sharing integration allows you to broadcast your screen through LiveKit. 
 2. Add your app and broadcast extension to the same app group.
 3. Have your `SampleHandler` class extend `LKSampleHandler` and clear out any overrides.
 4. Override `appGroupIdentifier()` in `SampleHandler to return the app group identifier.
-5. Before broadcasting, supply the url/token to the app group's `UserDefaults` with the keys `livekit_url`/`livekit_token`.
 
 ### Add a new Broadcast Extension
 Add a Broadcast Upload Extension through `File` -> `New` -> `Target`.
@@ -27,15 +26,4 @@ Add your extension to an app group by going to your extension's target in the pr
 
 The result should look similar to the one in our [example](https://github.com/livekit/client-example-swift/blob/main/iOS/BroadcastExt/SampleHandler.swift)
 
-### Preparing for Broadcast
-
-Before broadcasting, the url and token need to be supplied to the extension. Do so by creating a `UserDefaults` with the app group identifier and passing in the url and token with the `livekit_url` & `livekit_token` keys.
-
-```swift
-if let ud = UserDefaults(suiteName: "group.io.livekit.example.SwiftSDK.1") {
-    ud.set(room.url, forKey: "livekit_url")
-    ud.set(room.token, forKey: "livekit_token")
-}
-```
-
-Your broadcast extension is now ready for broadcast through either the Control Center, or `RPSystemBroadcastPickerView`.
+Your broadcast extension is now ready for broadcast.
