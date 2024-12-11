@@ -8,6 +8,8 @@ LiveKit supports integration with ReplayKit to publish a video track based on yo
 4. Add your app group identifier to your Info.plist in both targets under `RTCAppGroupIdentifier`
 5. Add your extension's bundle identifier to your main app's Info.plist under `RTCScreenSharingExtension`.
 
+## More Details
+
 ### Add a new Broadcast Extension
 
 Add a Broadcast Upload Extension through `File` -> `New` -> `Target`.
