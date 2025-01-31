@@ -1,0 +1,1 @@
+See https://github.com/livekit/client-sdk-swift/blob/main/Docs/ios-screen-sharing.md
